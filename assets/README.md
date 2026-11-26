@@ -82,3 +82,12 @@ These silent MP4 clips were recorded from the actual SDL applications using scri
 These earlier Chess and Komplex clips use H.264, 1200 × 676, 30 fps, no audio,
 and MP4 fast-start metadata. The earlier Iron Duel clip from revision
 `54317782f12a22142cc155b4ced401faaf5018b2` was replaced on 2026-10-08 as described above.
+
+<!-- README mascot -->
+<p align="center">
+  <a href="https://commons.wikimedia.org/wiki/File:Cute-girl.svg">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Cute-girl.svg/500px-Cute-girl.svg.png" alt="Anime girl with a tablet" width="220">
+  </a>
+  <br>
+  <sub>Art by <a href="https://commons.wikimedia.org/wiki/File:Cute-girl.svg">bogdan</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></sub>
+</p>
