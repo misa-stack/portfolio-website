@@ -8,9 +8,9 @@
   },
   "works": {
     "title": "Projects | Michal Krbec, C++ Developer",
-    "description": "FBManager, a Python CLI for Facebook Pages, alongside my C++ chess engine, Komplex fractal explorer, and Iron Duel. Explore the projects and source code.",
+    "description": "Explore my Rust programming language, C++ chess engine, Komplex fractal explorer, and Iron Duel, with links to their source code.",
     "ogTitle": "Projects | Michal Krbec, C++ Developer",
-    "ogDescription": "FBManager for Facebook Pages, a chess engine, fractal explorer, and artillery game. Explore my Python and C++ projects and read the source.",
+    "ogDescription": "A programming language, chess engine, fractal explorer, and artillery game. Explore my Rust and C++ projects and read the source.",
     "url": "https://misa.is-a.dev/works"
   },
   "about": {
