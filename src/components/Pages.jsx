@@ -13,7 +13,7 @@ export function Home({ t }) {
     <div><p>{t(...copy.index[0])}</p><a className="text-link" href="/works.html#mylang">{t('View my work', 'Moje projekty')} <FiArrowRight/></a></div>
   </section>;
 }
-const projectIcons = { fbmanager: FiTerminal, chess: FiGrid, komplex: FiLayers, 'iron-duel': FiTarget };
+const projectIcons = { chess: FiGrid, komplex: FiLayers, 'iron-duel': FiTarget };
 
 export function Works({ t }) {
   return <div className="works">
