@@ -80,12 +80,13 @@ try:
     wait("!!document.querySelector('.contact')")
     js("document.querySelector('.contact-links a').focus()")
     wait("document.querySelector('[role=tooltip]')?.textContent === 'misamichal.k@gmail.com'")
-    for page, target in [('works','fbmanager'), ('works','chess'), ('works','komplex'),
+    for page, target in [('works','chess'), ('works','komplex'),
                          ('works','iron-duel'), ('about','linux'), ('about','fpv'), ('about','outside-code')]:
         visit('/' + page + '.html#' + target)
         assert js('return !!document.querySelector(location.hash)')
     visit('/works.html')
-    for project in ['fbmanager', 'chess', 'komplex', 'iron-duel']:
+    assert js("return !document.querySelector('#fbmanager')")
+    for project in ['chess', 'komplex', 'iron-duel']:
         row = '#' + project
         coords = js(f"const s=document.querySelector('{row} summary');s.scrollIntoView({{block:'center'}});const r=s.getBoundingClientRect();return [r.x+10,r.y+10]")
         request(base + '/goog/cdp/execute', {'cmd': 'Input.dispatchMouseEvent', 'params': {
