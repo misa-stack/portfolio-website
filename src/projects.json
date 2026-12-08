@@ -1,26 +1,5 @@
 [
   {
-    "id": "fbmanager",
-    "name": [
-      "FBManager",
-      "FBManager"
-    ],
-    "repo": "facebook-post-manager",
-    "summary": [
-      "A terminal tool for managing Facebook Pages.",
-      "Terminálový nástroj pro správu facebookových stránek."
-    ],
-    "description": [
-      "A Python CLI for Facebook Pages I’m authorized to manage. It brings publishing, Page authorization, and local action history into one terminal workflow, with an interactive menu or individual commands.",
-      "Python CLI pro facebookové stránky, které mám oprávnění spravovat. Publikování, autorizaci stránek a místní historii akcí spojuje do jednoho nástroje s interaktivním menu i samostatnými příkazy."
-    ],
-    "image": "fbmanager-terminal.webp",
-    "alt": [
-      "FBManager terminal menu",
-      "Terminálové menu FBManageru"
-    ]
-  },
-  {
     "id": "chess",
     "name": [
       "Chess",
