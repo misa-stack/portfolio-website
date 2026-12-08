@@ -1,0 +1,7 @@
+---
+import Layout from '../Layout.astro';
+export function getStaticPaths() {
+  return ['works', 'about', 'pricing', 'contact'].map(page => ({ params: { page } }));
+}
+---
+<Layout page={Astro.params.page} />

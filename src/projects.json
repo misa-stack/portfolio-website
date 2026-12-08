@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fbmanager",
+    "name": [
+      "FBManager",
+      "FBManager"
+    ],
+    "repo": "facebook-post-manager",
+    "summary": [
+      "A terminal tool for managing Facebook Pages.",
+      "Terminálový nástroj pro správu facebookových stránek."
+    ],
+    "description": [
+      "A Python CLI for Facebook Pages I’m authorized to manage. It brings publishing, Page authorization, and local action history into one terminal workflow, with an interactive menu or individual commands.",
+      "Python CLI pro facebookové stránky, které mám oprávnění spravovat. Publikování, autorizaci stránek a místní historii akcí spojuje do jednoho nástroje s interaktivním menu i samostatnými příkazy."
+    ],
+    "image": "fbmanager-terminal.webp",
+    "alt": [
+      "FBManager terminal menu",
+      "Terminálové menu FBManageru"
+    ]
+  },
+  {
+    "id": "chess",
+    "name": [
+      "Chess",
+      "Šachy"
+    ],
+    "repo": "chess",
+    "summary": [
+      "My custom chess engine.",
+      "Můj vlastní šachový engine."
+    ],
+    "description": [
+      "I write the engine behind the moves: legal move generation, position evaluation, and search. You can play through the SDL interface or run the same engine from the command line over UCI.",
+      "Píšu vlastní engine: generování legálních tahů, hodnocení pozic i prohledávání. Hrát se dá v SDL rozhraní, stejný engine ale běží i z příkazové řádky přes UCI."
+    ],
+    "image": "chess-current.webp",
+    "alt": [
+      "Chess position in the SDL interface",
+      "Šachová pozice v rozhraní SDL"
+    ]
+  },
+  {
+    "id": "komplex",
+    "name": [
+      "Komplex",
+      "Komplex"
+    ],
+    "repo": "Komplex",
+    "summary": [
+      "A visual guide to complex numbers.",
+      "Vizuální průvodce komplexními čísly."
+    ],
+    "description": [
+      "A C++ and Qt 6 app for exploring Mandelbrot, Julia, Burning Ship, and Tricorn fractals. You can change the parameters, zoom into the result, and read the maths behind it alongside the image.",
+      "Aplikace v C++ a Qt 6 pro Mandelbrotovu a Juliovu množinu, Hořící loď a Trojrožec. Můžeš měnit parametry, přibližovat výsledek a vedle obrazu si přečíst matematiku, která za ním stojí."
+    ],
+    "image": "komplex-mandelbrot.webp",
+    "alt": [
+      "Mandelbrot set beside its maths lesson",
+      "Mandelbrotova množina vedle matematické lekce"
+    ]
+  },
+  {
+    "id": "iron-duel",
+    "name": [
+      "Iron Duel",
+      "Ocelový duel"
+    ],
+    "repo": "iron-duel",
+    "summary": [
+      "A duel game built with C++ and SDL2.",
+      "Soubojová hra napsaná v C++ a SDL2."
+    ],
+    "description": [
+      "An artillery game for 2–9 local players, with AI opponents when the keyboard isn’t crowded. Five weapons, collapsing terrain, and replays that check every completed shot.",
+      "Dělostřelecká hra pro 2–9 místních hráčů. Když u klávesnice není dost lidí, doplní je AI. Pět zbraní, hroutící se terén a záznamy, které kontrolují každý dokončený výstřel."
+    ],
+    "image": "iron-duel.webp",
+    "alt": [
+      "A shot hitting the terrain in Iron Duel",
+      "Dopad střely na terén v Ocelovém duelu"
+    ]
+  }
+]

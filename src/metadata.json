@@ -1,0 +1,37 @@
+{
+  "index": {
+    "title": "Michal Krbec | Cybersecurity Student and C++ Developer",
+    "description": "Michal Krbec studies cybersecurity and builds C++ projects to understand how they work. Explore his chess engine, fractal viewer, and FPV interests.",
+    "ogTitle": "Michal Krbec | Cybersecurity Student and C++ Developer",
+    "ogDescription": "A custom chess engine, a fractal explorer, and the curiosity behind them. C++, cybersecurity, and FPV with Michal Krbec.",
+    "url": "https://misa.is-a.dev/"
+  },
+  "works": {
+    "title": "Projects | Michal Krbec, C++ Developer",
+    "description": "FBManager, a Python CLI for Facebook Pages, alongside my C++ chess engine, Komplex fractal explorer, and Iron Duel. Explore the projects and source code.",
+    "ogTitle": "Projects | Michal Krbec, C++ Developer",
+    "ogDescription": "FBManager for Facebook Pages, a chess engine, fractal explorer, and artillery game. Explore my Python and C++ projects and read the source.",
+    "url": "https://misa.is-a.dev/works"
+  },
+  "about": {
+    "title": "About Michal Krbec | C++, Cybersecurity and FPV",
+    "description": "About Michal Krbec, a second-year cybersecurity student at SSPŠ interested in C++, mathematics, algorithms, Arch Linux, and FPV systems.",
+    "ogTitle": "About Michal Krbec | C++, Cybersecurity and FPV",
+    "ogDescription": "Why I write C++ to understand algorithms, spend too long configuring Arch, and still make time for FPV and dancing.",
+    "url": "https://misa.is-a.dev/about"
+  },
+  "pricing": {
+    "title": "Services | Michal Krbec, Tutoring and Small Apps",
+    "description": "Maths and programming tutoring with Michal Krbec for 400 CZK/hour, online or in Prague. Small C++ apps start with a free outline.",
+    "ogTitle": "Services | Michal Krbec, Tutoring and Small Apps",
+    "ogDescription": "Get to the why with maths and programming tutoring, or work with Michal Krbec on a small C++ app.",
+    "url": "https://misa.is-a.dev/pricing"
+  },
+  "contact": {
+    "title": "Contact Michal Krbec | Projects, Roles and Tutoring",
+    "description": "Talk to Michal Krbec about a developer role, a project to build together, or maths and programming tutoring. Online or in Prague.",
+    "ogTitle": "Contact Michal Krbec | Projects, Roles and Tutoring",
+    "ogDescription": "A role, a shared project, or a problem to work through. Get in touch with Michal Krbec.",
+    "url": "https://misa.is-a.dev/contact"
+  }
+}

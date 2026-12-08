@@ -1,0 +1,40 @@
+{
+  "index": [
+    [
+      "I study cybersecurity, write C++, and I’m learning Rust. “How does that work?” has a habit of turning into another project.",
+      "Studuji kyberbezpečnost, píšu v C++ a učím se Rust. Otázka „jak to funguje?“ u mě dost často končí dalším projektem."
+    ]
+  ],
+  "about": [
+    [
+      "I’m Michal, a second-year cybersecurity student at SSPŠ in Prague. I’m learning Rust by building mylang, a compiler for my own language. I like mathematics and algorithms, especially when I can write them in C++ and see what they actually do. An explanation makes more sense to me once I have something to run, measure, and take apart.",
+      "Jsem Michal a studuji druhý ročník kyberbezpečnosti na SSPŠ v Praze. Rust se učím při vývoji mylang, překladače pro vlastní jazyk. Baví mě matematika a algoritmy, hlavně když si je můžu napsat v C++ a sledovat, co opravdu dělají. Nejlépe se v nich zorientuji, když mám co spustit, změřit a rozebrat."
+    ],
+    [
+      "I run Arch Linux with Hyprland. Hyprland tiles my windows, Quickshell handles my desktop controls, and Kitty is my terminal. I can spend twenty hours editing a config for one nice animation.",
+      "Používám Arch Linux s Hyprlandem. Hyprland mi skládá okna, ovládání plochy mám v Quickshellu a jako terminál používám Kitty. Kvůli jedné pěkné animaci klidně strávím dvacet hodin úpravami konfiguráku."
+    ],
+    [
+      "At Lex Defensio Initiative (LDI), I help choose components, assemble hardware, and write code for FPV systems. That has included an FPV video-signal relay, with both the hardware and the programming to think about.",
+      "V Lex Defensio Initiative (LDI) pomáhám vybírat součástky, stavět hardware a psát kód pro FPV systémy. Pracoval jsem i na retranslátoru FPV videosignálu, kde bylo potřeba řešit hardware i programování."
+    ],
+    [
+      "I train Latin and ballroom dance at DanceExpert. In 2025 I won the U21 category at the SUT Czech Championships. Away from the dance floor, I play Hearts of Iron IV.",
+      "V DanceExpertu trénuju latinskoamerické a standardní tance. V roce 2025 jsem vyhrál kategorii U21 na MČR SUT. Když nejsem na parketu, hraju Hearts of Iron IV."
+    ]
+  ],
+  "pricing": [
+    [
+      "Bring the exercise, error message, or concept you're stuck on. We'll go through the steps and why they work, then try a few examples. The goal is to make the next problem something you can tackle yourself.",
+      "Přines příklad, chybovou hlášku nebo téma, ve kterém tápeš. Projdeme jednotlivé kroky, vysvětlíme si, proč fungují, a vyzkoušíme pár příkladů. Cílem je, aby sis s tím dalším dokázal poradit sám."
+    ],
+    [
+      "I build small C++ tools, simulations, calculation programs, and desktop apps. Tell me what you need to do and who will use it. That gives us something concrete to design around.",
+      "Tvořím menší nástroje, simulace, výpočetní programy a desktopové aplikace v C++. Napiš, co potřebuješ řešit a kdo bude program používat. Od toho se pak odvíjí návrh."
+    ],
+    [
+      "You talk directly with me and try the work as it takes shape. Your feedback helps decide what needs changing. I want each feature to have a reason to exist.",
+      "Mluvíš přímo se mnou a program si průběžně zkoušíš. Podle tvých připomínek řešíme, co upravit. Chci, aby každá funkce měla důvod, proč v programu je."
+    ]
+  ]
+}

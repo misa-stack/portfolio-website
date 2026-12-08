@@ -1,0 +1,42 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import Portfolio from './components/Portfolio';
+import metadata from './metadata.json';
+import './style.css';
+const {page} = Astro.props;
+const meta = metadata[page as keyof typeof metadata];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{meta.title}</title>
+  <meta name="description" content={meta.description} />
+  <meta name="theme-color" content="#191719" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={meta.ogTitle} />
+  <meta property="og:description" content={meta.ogDescription} />
+  <meta property="og:url" content={meta.url} />
+  <meta property="og:image" content="https://misa.is-a.dev/og-image.png" />
+  <link rel="canonical" href={meta.url} />
+  <link rel="icon" href="/favicon.svg" />
+  <ClientRouter />
+  <script>import "./scroll-navigation";</script>
+  <script is:inline>
+    function restoreTheme(root) {
+      try { root.dataset.theme = localStorage.getItem('portfolio-theme') === 'light' ? 'light' : 'dark'; } catch {}
+    }
+    restoreTheme(document.documentElement);
+    document.addEventListener('astro:before-swap', e => restoreTheme(e.newDocument.documentElement));
+  </script>
+</head>
+<body>
+  <noscript>
+    <style is:inline>.dock,.menu-trigger{display:none!important}.plain-nav{display:flex;flex-wrap:wrap;gap:1em;padding:1em}</style>
+    <nav class="plain-nav" aria-label="Navigation">
+      <a href="/index.html">Home</a><a href="/works.html">Works</a><a href="/about.html">About</a><a href="/pricing.html">Services</a><a href="/contact.html">Contact</a>
+    </nav>
+  </noscript>
+  <Portfolio page={page} client:load /></body>
+</html>
